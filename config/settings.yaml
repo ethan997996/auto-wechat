@@ -1,0 +1,40 @@
+# 内容生成参数
+generation:
+  default_word_count: 2000
+  outline_temperature: 0.7
+  article_temperature: 0.8
+  max_tokens: 4096
+
+# 定时调度默认配置（工作日轮换）
+schedules:
+  - content_type: product_review
+    cron: "0 9 * * 1"  # 周一 9:00
+    description: "产品评测 - 每周一"
+  - content_type: usage_tips
+    cron: "0 9 * * 2"  # 周二 9:00
+    description: "使用技巧 - 每周二"
+  - content_type: comparison
+    cron: "0 9 * * 3"  # 周三 9:00
+    description: "对比横评 - 每周三"
+  - content_type: outdoor_scenario
+    cron: "0 9 * * 4"  # 周四 9:00
+    description: "户外场景 - 每周四"
+  - content_type: industry_news
+    cron: "0 9 * * 5"  # 周五 9:00
+    description: "行业资讯 - 每周五"
+
+# 内容类型中文名称映射
+content_type_labels:
+  product_review: "产品评测"
+  usage_tips: "使用技巧"
+  comparison: "对比横评"
+  outdoor_scenario: "户外场景"
+  industry_news: "行业资讯"
+
+# 微信文章参数
+wechat:
+  need_open_comment: 1
+  only_fans_can_comment: 0
+  cover_image_width: 900
+  cover_image_height: 500
+  inline_image_max_width: 1080

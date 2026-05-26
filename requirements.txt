@@ -1,0 +1,13 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy[asyncio]>=2.0.37
+aiosqlite==0.20.0
+alembic==1.14.0
+httpx==0.28.1
+apscheduler==3.11.0
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+cryptography==44.0.0
+pillow>=11.2.0
+mistune==3.1.0
+pyyaml==6.0.2
